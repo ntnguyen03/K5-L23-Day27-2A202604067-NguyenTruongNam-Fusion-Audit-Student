@@ -1,0 +1,14 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,7,7,cam03,P1,Mốc trước bước nhảy,Track 7 lệch khoảng 2 px
+sequence_01,8,7,cam03,P1,Kiểm bước nhảy,Track 7 lệch khoảng 24 px trên cam03
+sequence_01,9,3,cam01,P1,Mốc kích thước,Frame cuối trước đoạn trôi chiều dài
+sequence_01,12,3,cam01,P1,Kiểm kích thước,Xác nhận cờ tăng chiều dài 25%
+sequence_02,8,7,cam01,P1,Kiểm mẫu không có cờ,Không có cờ tự động để đối chiếu tại mẫu này
+sequence_03,6,8,cam05,P1,Kiểm đồng bộ,Xe chạy track 8 lệch khoảng 24 px
+sequence_03,5,2,cam01,P1,Mốc hướng,Frame tham chiếu trước khi yaw đổi
+sequence_03,6,2,cam01,P1,Kiểm lật hướng,Xác nhận theo yaw 3D nhảy 180 độ
+sequence_03,11,4,cam01,P1,Kiểm vị trí trước bước nhảy,Đầu bước 11–12 của track 4 đạt 84 m/s
+sequence_03,12,6,cam01,P1,Đối chiếu hai ID,Track 6 cũng đạt 84 m/s cùng bước
+sequence_04,6,5,cam01,P1,Kiểm chiều dài,Xác nhận chiều dài 9.50 m vượt ngưỡng 6 m
+sequence_04,6,90,cam05,P1,Kiểm vật thiếu điểm,Dưới 10 điểm trong đoạn 4–11
+sequence_04,9,90,cam01,P1,Đối chiếu góc thứ hai,Xác nhận cờ thiếu điểm kéo dài trên track 90

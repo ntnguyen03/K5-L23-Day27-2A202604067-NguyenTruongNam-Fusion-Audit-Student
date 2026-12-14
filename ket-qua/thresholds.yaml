@@ -1,0 +1,13 @@
+# Day 27 · ngưỡng của nhóm. Mỗi dòng một lý do lấy từ track_health_0N.csv.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames: 3     # lý do: yêu cầu lệch kéo dài qua ít nhất 3 frame để loại dao động đơn lẻ
+moving_px: 6.0          # lý do: residual p95 của 40 track có số đo là 4.8 px; chọn 6 px cao hơn nền sạch
+moving_speed_ms: 1.0    # lý do: xe đỗ có tốc độ trung vị 0.58 m/s, xe chạy từ 6.77 m/s trở lên
+size_cv: 0.05           # lý do: 40/41 track có size_cv không quá 0.021; một track đạt 0.111
+yaw_jump_deg: 120       # lý do: 40/41 track có yaw_jump 0 độ; một track có bước nhảy 180 độ
+v_max_car_ms: 50        # lý do: tốc độ cao nhất trong 41 track là 13.36 m/s; 50 m/s là ngưỡng loại xe lỗi rõ rệt
+no_support_frames: 3    # lý do: yêu cầu thiếu hỗ trợ kéo dài 3 frame để tránh cờ do mất điểm nhất thời
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
